@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="search_bar" type="id" />
+    <item name="save_life_illustration" type="id" />
+    <item name="blood_donor_card" type="id" />
+    <item name="blood_recipient_card" type="id" />
+    <item name="create_post_card" type="id" />
+    <item name="blood_given_card" type="id" />
+</resources>

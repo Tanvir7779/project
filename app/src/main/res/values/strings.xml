@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BloodDonationApp</string> <string name="user_name">User name</string>
+    <string name="user_location">Donate blood, GA</string>
+
+    <string name="search_blood_hint">Search Blood</string>
+
+    <string name="save_a_life_title">Save a life</string>
+    <string name="give_blood_subtitle">Give Blood</string>
+
+    <string name="activity_as_title">Activity As</string>
+    <string name="blood_donor_title">Blood Donor</string>
+    <string name="blood_donor_posts">129 post</string>
+    <string name="blood_recipient_title">Blood Recipient</string>
+    <string name="blood_recipient_posts">9 post</string>
+    <string name="create_post_title">Create Post</string>
+    <string name="create_post_subtitle">It\'s easy! 2 Step</string>
+    <string name="blood_given_title">Blood Given</string>
+    <string name="blood_given_subtitle">It\'s easy! 1 Step</string>
+
+    <string name="blood_group_title">Blood Group</string>
+    <string name="blood_a_plus">A+</string>
+    <string name="blood_a_minus">A-</string>
+    <string name="blood_b_plus">B+</string>
+    <string name="blood_b_minus">B-</string>
+    <string name="blood_o_plus">O+</string>
+    <string name="blood_o_minus">O-</string>
+    <string name="blood_ab_plus">AB+</string>
+    <string name="blood_ab_minus">AB-</string>
+
+    <string name="recently_viewed_title">Recently Viewed</string>
+    <string name="emergency_blood_needed">Emergency B+ Blood Needed</string>
+    <string name="hospital_mahap">Hospital Mahap</string>
+    <string name="hospital_caree">Hospital Caree</string>
+    <string name="date_feb_2022">12 Feb 2022</string>
+
+    <string name="our_contribution_title">Our Contribution</string>
+    <string name="blood_donated_count">1K+</string>
+    <string name="blood_donated_label">Blood Donated</string>
+    <string name="post_everyday_count">20</string>
+    <string name="post_everyday_label">Post everyday</string>
+    <string name="blood_journey_count">1K+</string>
+    <string name="blood_journey_label">Blood Journey</string>
+
+    <string name="recent_post_title">Recent Post</string>
+    <string name="post_title_1">Who can give blood - WHO</string>
+    <string name="post_title_2">Post-donation advice to blood...</string>
+    <string name="post_title_3">Risks of donating blood: chronicell...</string>
+<!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>
